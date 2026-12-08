@@ -24,6 +24,10 @@ A hand-written C++20 / OpenGL 3.3 mini renderer. The images below are actual run
 
 ![Face and hair detail](docs/images/showcase_detail.png)
 
+### 光照环绕（GIF）
+
+![Light orbit](docs/images/opengl_light_orbit.gif)
+
 ## 说明
 
 - 截图来自本项目实际运行窗口，分辨率为 1920×1080。
