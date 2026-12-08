@@ -4,6 +4,7 @@ x64/
 Debug/
 Release/
 output/
+capture/
 *.user
 *.VC.db
 *.VC.opendb
