@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="资源文件\vs_fs">
+      <UniqueIdentifier>{61e871dc-9a3d-487a-9dc9-fb0b1a55c83e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源文件\head">
+      <UniqueIdentifier>{ef63a33c-73a1-4be4-9bdf-11b57d3700b7}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="glsl.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="glad.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="vs_fs\2D.fs">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+    <None Include="vs_fs\2D.vs">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+    <None Include="vs_fs\light.fs">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+    <None Include="vs_fs\model.fs">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+    <None Include="vs_fs\model.vs">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+    <None Include="vs_fs\out_line.fs">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+    <None Include="vs_fs\out_line.vs">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+    <None Include="vs_fs\skybox.fs">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+    <None Include="vs_fs\skybox.vs">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+    <None Include="vs_fs\texture.fs">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+    <None Include="vs_fs\texture.vs">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+    <None Include="vs_fs\blue.fs">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+    <None Include="vs_fs\glsl.fs">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+    <None Include="vs_fs\glsl.vs">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+    <None Include="vs_fs\green.fs">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+    <None Include="vs_fs\red.fs">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+    <None Include="vs_fs\yellow.fs">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+    <None Include="vs_fs\geo.fs">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+    <None Include="vs_fs\geo.vs">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+    <None Include="vs_fs\geo.geo">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+    <None Include="vs_fs\ground.fs">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+    <None Include="vs_fs\ground.vs">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+    <None Include="vs_fs\depth.fs">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+    <None Include="vs_fs\depth.vs">
+      <Filter>资源文件\vs_fs</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="head\ez_tri_shader.h">
+      <Filter>资源文件\head</Filter>
+    </ClInclude>
+    <ClInclude Include="head\gl_class.h">
+      <Filter>资源文件\head</Filter>
+    </ClInclude>
+    <ClInclude Include="head\stb_image.h">
+      <Filter>资源文件\head</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

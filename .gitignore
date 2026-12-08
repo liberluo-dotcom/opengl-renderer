@@ -1,0 +1,23 @@
+# Build outputs
+.vs/
+x64/
+Debug/
+Release/
+output/
+*.user
+*.VC.db
+*.VC.opendb
+*.log
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+
+# Third-party assets are intentionally excluded (see assets/README.md)
+assets/*
+!assets/README.md
+
+# OS
+Thumbs.db
+.DS_Store
